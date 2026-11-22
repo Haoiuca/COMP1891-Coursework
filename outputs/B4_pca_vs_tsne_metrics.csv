@@ -1,0 +1,6 @@
+method,trustworthiness_k10,silhouette_in_2D,explained_var_%
+PCA (2D),0.9178,0.4602,66.9212
+t-SNE (perp=5),0.9404,0.4684,
+t-SNE (perp=20),0.9567,0.6296,
+t-SNE (perp=35),0.9642,0.6404,
+t-SNE (perp=50),0.9608,0.6341,

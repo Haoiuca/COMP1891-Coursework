@@ -1,0 +1,4 @@
+method,accuracy,balanced_accuracy,macro_f1,weighted_f1,false_neutral_count,false_neutral_rate_%,face_detect_failures
+1. Custom 6-Class CNN (FER2013 scratch),0.6304,0.628,0.6617,0.6617,3,7.8947,5
+2. 6-Ref Expressions Prototype Matcher,0.4783,0.4732,0.4824,0.4888,1,2.6316,5
+3. Pretrained ViT Benchmark (trpakov),0.6739,0.6756,0.7197,0.7165,2,5.2632,5

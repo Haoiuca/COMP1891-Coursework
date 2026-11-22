@@ -1,0 +1,10 @@
+feature,type,role,decision,justification
+HousePrice,Continuous (£),Target (B1),Include,Outcome the agent wants to explain/predict.
+Lounge_space,Continuous (ft²),Predictor,Include,Living area is a primary value driver; strong correlation with price.
+Driveway_size,Continuous (ft²),Predictor,Include,Strong correlation; proxy for garage/plot quality. Collinear with Parking.
+Parking_capacity,Discrete (cars),Predictor,Include (after cleaning),"Strongest correlation, but stored as text → must be converted."
+Bathrooms,Discrete,Predictor,Include,Moderate–strong correlation; amenity indicator.
+Year_build,Encoded date,Predictor,Include (after recovery),"Corrupted to Excel serials, but recovered index correlates ~0.57 with price."
+Bedrooms,Discrete,Predictor,Include,Weaker correlation; still a standard buyer criterion.
+Land_area,Continuous (ft²),Predictor,Include (log-transformed),Weak Pearson r caused by extreme outliers; rank correlation is higher.
+Rating,Ordinal 1–9,Target (B2/B3),Exclude from B1 predictors,Near-zero correlation with price; used as the class label in B2/B3.

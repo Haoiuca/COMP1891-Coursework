@@ -1,0 +1,9 @@
+,pearson_r,spearman_rho
+Parking_capacity,0.742,0.767
+Driveway_size,0.701,0.722
+Bathrooms,0.607,0.704
+Year_build,0.571,0.686
+Lounge_space,0.667,0.615
+Land_area,0.264,0.468
+Bedrooms,0.243,0.338
+Rating,-0.034,-0.071

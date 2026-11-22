@@ -1,0 +1,15 @@
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10
+matplotlib>=3.7
+seaborn>=0.12
+scikit-learn>=1.5
+statsmodels>=0.14
+Pillow>=10.0
+opencv-python>=4.8
+torch>=2.2
+tensorflow>=2.16
+transformers>=4.40
+kagglehub>=0.3
+nbformat>=5.9
+jupyter>=1.0

@@ -1,0 +1,11 @@
+,dtype_before,dtype_after,missing_before,missing_after (EDA copy)
+Land_area,int64,int64,0.0,0
+Bathrooms,float64,Int64,2.0,0
+Bedrooms,int64,Int64,0.0,0
+Driveway_size,float64,float64,4.0,0
+Lounge_space,float64,float64,1.0,0
+Parking_capacity,object,Int64,1.0,0
+Rating,float64,Int64,1.0,1
+HousePrice,int64,int64,0.0,0
+Build_index,,int64,,0
+log_Land_area,,float64,,0

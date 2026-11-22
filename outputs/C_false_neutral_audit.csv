@@ -1,0 +1,4 @@
+filename,true_label,face_detected,blazeface_conf,cnn_pred,cnn_conf,cnn_p_neutral,cnn_p_true,proto_pred,proto_cos_sim,vit_pred,vit_conf,vit_p_neutral
+emp_08.png,Angry,True,0.903,Neutral,0.43,0.43,0.242,Angry,0.664,Sad,0.833,0.074
+emp_18.png,Happy,True,0.833,Neutral,0.882,0.882,0.045,Neutral,0.857,Neutral,0.99,0.99
+emp_45.png,Sad,True,0.876,Neutral,0.557,0.557,0.239,Sad,0.768,Neutral,0.675,0.675

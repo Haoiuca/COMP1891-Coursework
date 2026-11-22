@@ -1,0 +1,5 @@
+feature,IQR flags,robust-z flags,smallest flagged value,max
+Land_area,16,8,1680.0,215245.0
+Driveway_size,2,0,1025.0,1053.0
+Lounge_space,1,0,2392.0,2392.0
+HousePrice,9,4,360000.0,437154.0

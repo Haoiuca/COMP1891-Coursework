@@ -1,0 +1,5 @@
+variant,test_R2,test_MAE_£,test_RMSE_£,test_MAPE_%
+"OLS (log_Land_area, baseline)",0.7032,28370.2253,36790.5897,16.5938
+Log-target OLS (log HousePrice),0.7874,22334.8681,31133.6738,12.3574
+OLS with raw Land_area,0.6893,29501.3814,37643.1478,17.0665
+OLS excluding extreme plots (>30k ft²) in train,0.701,28376.6369,36925.912,16.4911

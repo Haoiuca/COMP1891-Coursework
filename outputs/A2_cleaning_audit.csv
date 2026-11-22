@@ -1,0 +1,12 @@
+category,column,issue found,rows affected,action taken
+Format,Parking_capacity,"Numbers written as words ('One','Two','Three'); dtype object",3,Mapped words → integers; cast to numeric
+Format,Year_build,Values are Excel date serials displayed as 1950 dates (198) or raw integers (2),200,Converted all to serial; derived ordinal Build_index = serial − min
+Datatype,"Bathrooms, Bedrooms, Parking_capacity, Rating",Stored as float/object,200,Cast to nullable integer (Int64)
+Duplicates,all,Exact and feature-level duplicates,0,None found; nothing removed
+Missing,Driveway_size,4 missing value(s),4,Median imputation (= 463) for EDA; train-only imputer in B
+Missing,Lounge_space,1 missing value(s),1,Median imputation (= 1112) for EDA; train-only imputer in B
+Missing,Bathrooms,2 missing value(s),2,Median imputation (= 2) for EDA; train-only imputer in B
+Missing,Parking_capacity,1 missing value(s),1,Median imputation (= 2) for EDA; train-only imputer in B
+Missing,Rating,1 missing label,1,Row excluded from classification (B2/B3) only
+Outliers,Land_area,"Extreme right skew (5 plots > 30,000 ft²)",16,Kept; log-transform added (log_Land_area); sensitivity test in B1
+Outliers,"HousePrice, Lounge_space, Driveway_size",IQR flags at upper tail,12,Verified as plausible; kept
